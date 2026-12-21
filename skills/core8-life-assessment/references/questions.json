@@ -1,0 +1,150 @@
+{
+  "title": "Core 8 Assessment",
+  "scale": "Rate each statement 1-10. 1 = not true of me at all. 10 = completely true of me.",
+  "areas": [
+    {
+      "id": "self_awareness",
+      "name": "Self Awareness",
+      "intro": "Do you know who you are, what you want, and how you really spend your life?",
+      "items": [
+        {"id": "sa1", "text": "I can state the purpose behind my business and my life in one sentence.", "reverse": false,
+         "mit": "Write a one-sentence purpose statement. Read it out loud every morning for 30 days."},
+        {"id": "sa2", "text": "I know my top strengths and use them every week.", "reverse": false,
+         "mit": "List your top 3 strengths. Block 3 hours this week for work that uses them."},
+        {"id": "sa3", "text": "I can name the weaknesses that cost me money, time, or relationships.", "reverse": false,
+         "mit": "Ask 3 people you trust: \"What's one habit of mine that holds me back?\" Write down the answers without defending yourself."},
+        {"id": "sa4", "text": "I question my thoughts before I act on them.", "reverse": false,
+         "mit": "When you feel a strong reaction, write the thought down. Ask \"Is this true? What else could be true?\" before you respond."},
+        {"id": "sa5", "text": "How I spend my time matches what I say matters most.", "reverse": false,
+         "mit": "Track your time for 5 workdays. Compare it to your top 3 priorities and cut one mismatch."}
+      ],
+      "reflection": "What type of leader do you want to be 12 months from now?"
+    },
+    {
+      "id": "accountability",
+      "name": "Accountability",
+      "intro": "Do you own your results and keep your word to yourself?",
+      "items": [
+        {"id": "ac1", "text": "I set clear targets each week and review them at the end of the week.", "reverse": false,
+         "mit": "Hold a 20-minute review every Friday: score the week 1-10, name the biggest obstacle, set 3 targets for next week."},
+        {"id": "ac2", "text": "When things go off course, I own my part before I look at others.", "reverse": false,
+         "mit": "After every setback, write \"What was my part?\" and answer it before any other note."},
+        {"id": "ac3", "text": "I have someone who holds me to my commitments.", "reverse": false,
+         "mit": "Pick an accountability partner or coach. Send them your 3 weekly targets every Monday."},
+        {"id": "ac4", "text": "I ask for help early instead of waiting until I'm stuck.", "reverse": false,
+         "mit": "Name one thing you're stuck on. Contact the person who can help within 48 hours."},
+        {"id": "ac5", "text": "I spend energy trying to change other people instead of changing myself.", "reverse": true,
+         "mit": "List 3 things you're trying to control in others. Swap each one for an action you control."}
+      ],
+      "reflection": "What was your biggest obstacle last week, and what needs to happen to make this week a success?"
+    },
+    {
+      "id": "performance",
+      "name": "Performance",
+      "intro": "Does your effort turn into results that move the business?",
+      "items": [
+        {"id": "pf1", "text": "My daily work moves my business's top goals forward.", "reverse": false,
+         "mit": "Write your top 3 business goals at the top of each day's task list. Cut or delegate tasks that serve none of them."},
+        {"id": "pf2", "text": "I measure results with clear numbers, not just effort.", "reverse": false,
+         "mit": "Pick 3 numbers that show if your business is winning. Check them every Monday."},
+        {"id": "pf3", "text": "I review what could have been done better after each project or month.", "reverse": false,
+         "mit": "Run a 15-minute \"what worked, what didn't, what's next\" review on the last day of each month."},
+        {"id": "pf4", "text": "I delegate work that someone else can do 80% as well as me.", "reverse": false,
+         "mit": "List every task you did this week. Delegate or automate the first 2 that don't need you."},
+        {"id": "pf5", "text": "I spend a lot of time on work outside my role as owner or leader.", "reverse": true,
+         "mit": "Write your role as owner in 5 bullets. Anything outside it goes on a hand-off list this week."}
+      ],
+      "reflection": "What result from the last 90 days are you proud of, and what would you do differently?"
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "intro": "Do people understand you, and do you understand them?",
+      "items": [
+        {"id": "cm1", "text": "I stay open-minded and change my view when someone makes a valid point.", "reverse": false,
+         "mit": "In your next 3 disagreements, restate the other person's view before you give yours."},
+        {"id": "cm2", "text": "I prepare for important conversations and think before I speak.", "reverse": false,
+         "mit": "Before each key conversation, write the one outcome you want and the 3 points you'll make."},
+        {"id": "cm3", "text": "I tailor my message to the person I'm talking to.", "reverse": false,
+         "mit": "Before you pitch or present, write one line on what this person cares about most. Lead with it."},
+        {"id": "cm4", "text": "I listen without interrupting.", "reverse": false,
+         "mit": "In every meeting this week, wait 2 full seconds after someone finishes before you speak."},
+        {"id": "cm5", "text": "I face hard conversations with clients, staff, or partners instead of avoiding them.", "reverse": false,
+         "mit": "Name the hard conversation you've been avoiding. Put it on the calendar within 7 days."}
+      ],
+      "reflection": "Which conversation have you been putting off, and what is it costing you?"
+    },
+    {
+      "id": "time_management",
+      "name": "Time Management",
+      "intro": "Do your hours go to what matters most?",
+      "items": [
+        {"id": "tm1", "text": "I start each day with clear goals for what I will finish.", "reverse": false,
+         "mit": "Before you end each day, write your top 3 outcomes for tomorrow."},
+        {"id": "tm2", "text": "I prioritize tasks by impact, not by urgency.", "reverse": false,
+         "mit": "Split your task list into \"moves revenue or goals\" and \"everything else.\" Finish the first group before noon."},
+        {"id": "tm3", "text": "I protect blocks of time for focused, deep work.", "reverse": false,
+         "mit": "Block two 90-minute focus sessions on your calendar this week. Phone off, door closed."},
+        {"id": "tm4", "text": "I often underestimate how long tasks will take.", "reverse": true,
+         "mit": "Add 50% to every time estimate for 2 weeks. Track how close you get."},
+        {"id": "tm5", "text": "My work suffers from last-minute rushing.", "reverse": true,
+         "mit": "Start every deadline task at least 3 days early. Schedule the first step today."}
+      ],
+      "reflection": "Where does most of your time go that you wish it didn't?"
+    },
+    {
+      "id": "emotional_intelligence",
+      "name": "Emotional Intelligence",
+      "intro": "Do you manage your emotions, or do they manage you?",
+      "items": [
+        {"id": "ei1", "text": "I can step back from my thoughts and feelings and examine them.", "reverse": false,
+         "mit": "Do a 5-minute check-in at the end of each day: what did I feel, and what set it off?"},
+        {"id": "ei2", "text": "My moods are easily affected by outside events.", "reverse": true,
+         "mit": "Pick one reset (a walk, 6 slow breaths, a 10-minute break). Use it before you respond when something throws you off."},
+        {"id": "ei3", "text": "I accept criticism without getting angry or defensive.", "reverse": false,
+         "mit": "Next time you get criticism, say \"Thank you, tell me more\" and take notes before you respond."},
+        {"id": "ei4", "text": "I control urges that could damage my health or my business.", "reverse": false,
+         "mit": "Name one urge that costs you (spending, scrolling, anger). Set one clear rule for it this week."},
+        {"id": "ei5", "text": "I consider how my decisions will affect other people.", "reverse": false,
+         "mit": "Before your next big decision, list who it affects and how each person will likely feel."}
+      ],
+      "reflection": "What situation most often knocks you off balance?"
+    },
+    {
+      "id": "consistency",
+      "name": "Consistency",
+      "intro": "Do you keep showing up after the excitement fades?",
+      "items": [
+        {"id": "cs1", "text": "I do the important work even when I don't feel like it.", "reverse": false,
+         "mit": "Pick one non-negotiable daily action for your business. Do it 30 days in a row."},
+        {"id": "cs2", "text": "I follow a daily routine most days.", "reverse": false,
+         "mit": "Write a 3-step morning routine. Follow it 5 days this week."},
+        {"id": "cs3", "text": "I follow through on what I say I'll do.", "reverse": false,
+         "mit": "For 2 weeks, write down every promise you make. Check each one off when it's done."},
+        {"id": "cs4", "text": "I start strong on new goals, then fade within a few weeks.", "reverse": true,
+         "mit": "Shrink your current goal to a 10-minute daily version. Build up only after 2 straight weeks."},
+        {"id": "cs5", "text": "I track my habits and progress so I can spot patterns.", "reverse": false,
+         "mit": "Track your top 3 habits daily. Review the tracker every Sunday."}
+      ],
+      "reflection": "Which habit, done every day for 90 days, would change your business the most?"
+    },
+    {
+      "id": "execution",
+      "name": "Execution",
+      "intro": "Do your ideas turn into finished work?",
+      "items": [
+        {"id": "ex1", "text": "I turn ideas into action within days, not months.", "reverse": false,
+         "mit": "Take your best idea from this month. Do its first step in the next 48 hours."},
+        {"id": "ex2", "text": "I break big goals into next steps with deadlines.", "reverse": false,
+         "mit": "Break your biggest goal into 90-day, 30-day and this-week steps. Put a date on each."},
+        {"id": "ex3", "text": "I wait for the perfect plan before I start.", "reverse": true,
+         "mit": "Launch one thing this month at \"good enough.\" Improve it from real feedback."},
+        {"id": "ex4", "text": "I finish projects instead of leaving them half done.", "reverse": false,
+         "mit": "List your open projects. Finish one, pause the rest, and start nothing new until it's done."},
+        {"id": "ex5", "text": "I make decisions quickly once I have enough information.", "reverse": false,
+         "mit": "Give every pending decision a deadline. When it arrives, decide with what you have."}
+      ],
+      "reflection": "What one project, finished in the next 90 days, would make the biggest difference?"
+    }
+  ]
+}

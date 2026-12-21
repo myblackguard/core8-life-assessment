@@ -1,0 +1,10 @@
+{
+  "business": "Blackguard",
+  "tagline": "Core 8 Assessment",
+  "primary": "#0B0B0C",
+  "accent": "#C9A227",
+  "light": "#F5F3EE",
+  "text": "#1C1C1E",
+  "muted": "#6B6B70",
+  "band_colors": {"Focus": "#B3412E", "Building": "#C9A227", "Strength": "#2F7D4F"}
+}
